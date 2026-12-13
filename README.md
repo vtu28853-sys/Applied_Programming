@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/vtu28853-sys/Applied_Programming/tree/master/0075-sort-colors) |
+| [0125-valid-palindrome](https://github.com/vtu28853-sys/Applied_Programming/tree/master/0125-valid-palindrome) |
 | [0142-linked-list-cycle-ii](https://github.com/vtu28853-sys/Applied_Programming/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/vtu28853-sys/Applied_Programming/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/vtu28853-sys/Applied_Programming/tree/master/0234-palindrome-linked-list) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/vtu28853-sys/Applied_Programming/tree/master/0020-valid-parentheses) |
+| [0125-valid-palindrome](https://github.com/vtu28853-sys/Applied_Programming/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/vtu28853-sys/Applied_Programming/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/vtu28853-sys/Applied_Programming/tree/master/0387-first-unique-character-in-a-string) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/vtu28853-sys/Applied_Programming/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
